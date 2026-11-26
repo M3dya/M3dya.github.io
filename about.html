@@ -293,6 +293,18 @@
         color: #bbb;
       }
 
+      .hero .lede + .lede { margin-top: 0.9rem; }
+      .hero .lede strong { color: var(--ink); font-weight: 500; }
+      .timeline .what .context {
+        font-size: 0.95rem;
+        color: var(--body);
+        margin: -0.35rem 0 0.75rem;
+      }
+      .principles { display: flex; flex-direction: column; gap: 1rem; max-width: 900px; }
+      .principle { border-left: 3px solid var(--ink); padding-left: 1.2rem; }
+      .principle strong { display: block; font-family: "Poppins"; font-weight: 600; color: var(--ink); font-size: 1.05rem; }
+      .principle span { font-size: 0.97rem; }
+
       /* ---- Skills ---- */
       .skill-grid {
         display: flex;
@@ -593,11 +605,16 @@
       <section class="hero container" aria-labelledby="about-heading">
         <h1 id="about-heading">About Medya</h1>
         <p class="lede">
-          Service Designer and UX Researcher with 7+ years of design experience. I help organizations understand how their services
-          really work for people, then turn those insights into clear designs
-          and better business decisions&mdash;across civic platforms, a
-          childcare enrolment service for Ontario families, a B2B AI product,
-          and health tech.
+          Product Designer and UX Researcher who started as an architect. I&rsquo;ve
+          worked in three countries and lived in Asia, Europe and North America.
+          For the last three years in Toronto I&rsquo;ve designed web and mobile
+          products end to end, from research and flows to high-fidelity Figma
+          UI, design systems and developer handoff.
+        </p>
+        <p class="lede">
+          I&rsquo;ve run <strong>60+ interviews and usability sessions</strong>, cut a
+          core AI workflow by <strong>43%</strong> and a website navigation by
+          <strong>57%</strong>. Eligible to work in Canada and the EU.
         </p>
       </section>
 
@@ -607,11 +624,12 @@
           <span class="eyebrow">Experience</span>
           <h2 id="exp-h">Where I&rsquo;ve Worked</h2>
           <p>
-            I lead research and design from field research and interviews
-            through journey maps, service blueprints, prototypes, and QA. I
-            can also build my own prototypes in HTML, CSS, and React, and my
-            background in architecture gives me a systems-level lens for
-            complex, multi-stakeholder services.
+            I lead products from research and interviews through flows,
+            high-fidelity UI, design systems and pre-launch QA. I have a
+            front-end certificate (99/100), so I design with engineering in
+            mind, and I build working prototypes with Claude Code and Lovable.
+            My architecture background gives me a systems-level lens for
+            complex, multi-stakeholder products.
           </p>
           <a
             class="resume-link"
@@ -621,48 +639,31 @@
 
           <div class="timeline">
             <div class="row">
-              <span class="when">Nov 2025 &ndash; Nov 2026</span>
+              <span class="when">Nov 2025 &ndash; Present</span>
               <div class="what">
-                <strong>Service Designer &amp; UX/QA Lead</strong>
-                <span class="company">Ontario Daycare Access (applydaycare.ca) &middot; Ontario (Remote)</span>
+                <strong>Co-Founder &amp; UX Designer</strong>
+                <span class="company">Ontario Daycare Access (applydaycare.ca) &middot; Toronto, ON</span>
+                <p class="context">Consumer web and mobile platform helping Ontario families find and apply for licensed childcare. Led UX/UI end to end.</p>
                 <ul class="bullets">
-                  <li>
-                    Led service design, UX research, and QA for a childcare discovery and enrolment platform for Ontario families, working closely with the founder to shape product direction and priorities.
-                  </li>
-                  <li>
-                    Planned and ran 45 structured parent interviews (research goals, topic maps, scripts) and led co-design workshops and stakeholder alignment sessions across a 25-week phased delivery.
-                  </li>
-                  <li>
-                    Mapped the end-to-end enrolment journey and built a service blueprint showing the backstage causes of friction; redesigned the enrolment flow after testing showed early sign-in caused drop-off, then validated the fix with follow-up prototype testing.
-                  </li>
-                  <li>
-                    Led structured QA testing across parent, provider, and admin roles, finding 15+ functional and UX defects and turning them into prioritized, wireframe-based fixes.
-                  </li>
-                  <li>
-                    Delivered a research findings report with system-level recommendations on fairness and transparency in a high-stakes public decision process.
-                  </li>
+                  <li>Interviewed 45 parents and providers and turned the findings into journeys, requirements and design priorities.</li>
+                  <li>Designed responsive Figma wireframes, high-fidelity UI and prototypes for parent, provider and admin workflows.</li>
+                  <li>Built and maintained the design system, reusing components and patterns so every screen stayed consistent and fast to build.</li>
+                  <li>Moved sign-in later in the journey and designed a passwordless email sign-in after usability testing revealed early friction.</li>
+                  <li>When research stalled for two weeks, pushed us into the first sprint: prototype, test with users, keep researching in parallel. Faster answers, same timeline.</li>
+                  <li>Reviewed built workflows across every role before launch and logged 15+ issues for engineering.</li>
                 </ul>
               </div>
             </div>
 
             <div class="row">
-              <span class="when">Feb 2023 &ndash; Jan 2024</span>
+              <span class="when">Mar 2025 &ndash; May 2025</span>
               <div class="what">
-                <strong>Service Designer &amp; UX Researcher</strong>
-                <span class="company">GLOCAL Foundation of Canada &middot; Toronto, ON</span>
+                <strong>UX Designer &middot; Independent Project</strong>
+                <span class="company">Finch 3D Onboarding Redesign</span>
+                <p class="context">B2B SaaS platform that uses AI to support architectural design.</p>
                 <ul class="bullets">
-                  <li>
-                    Led generative research, usability testing, and information architecture redesign for civic digital platforms serving multilingual, low-digital-literacy audiences across Canada.
-                  </li>
-                  <li>
-                    Ran interviews and usability sessions that surfaced trust and comprehension barriers in government-data tools.
-                  </li>
-                  <li>
-                    Designed service blueprints, journey maps, and Figma prototypes that turned complex tax and spending data into clear user flows, following the design system and WCAG 2.1 AA.
-                  </li>
-                  <li>
-                    Delivered evidence-based recommendations adopted into the platform redesign; hand-coded semantic HTML5 and SASS to build responsive layouts and maintained content in WordPress.
-                  </li>
+                  <li>Diagnosed why new users abandoned an onboarding step, using the product, competitor analysis of AEC software and my architecture background.</li>
+                  <li>Designed a guided 4-step flow with real-time validation and micro-interactions, built an interactive Figma prototype and presented it to the founder.</li>
                 </ul>
               </div>
             </div>
@@ -670,32 +671,27 @@
             <div class="row">
               <span class="when">Mar 2024 &ndash; Jan 2025</span>
               <div class="what">
-                <strong>UX Researcher &amp; Design Strategist</strong>
-                <span class="company">IdeateLive AI Platform &middot; Toronto, ON</span>
+                <strong>Product Designer</strong>
+                <span class="company">IdeateLive &middot; Toronto, ON (Remote)</span>
+                <p class="context">B2B web and mobile collaboration platform with AI features. Owned UX/UI end to end in a small product and engineering team.</p>
                 <ul class="bullets">
-                  <li>
-                    Led design strategy for a B2B AI platform with the CEO and development team in Agile (Scrum) sprints.
-                  </li>
-                  <li>
-                    Ran 17 user interviews plus usability testing to find onboarding, trust, and adoption gaps.
-                  </li>
-                  <li>
-                    Designed and tested prototypes each sprint, reducing the core user flow from 7 steps to 4, and partnered with product and engineering to ship research-driven fixes.
-                  </li>
+                  <li>Ran 17 interviews and usability tests that showed where users got lost during onboarding and why they hesitated to trust the AI.</li>
+                  <li>Redesigned the core AI workflow, cutting it by 43% (7 steps to 4) so users reached their first result with fewer drop-off points.</li>
+                  <li>Designed screens where users review, edit or approve AI-generated content before using it.</li>
+                  <li>Worked with the CEO, developers and QA in Agile sprints, turning insights into user stories and backlog priorities.</li>
                 </ul>
               </div>
             </div>
 
             <div class="row">
-              <span class="when">2022</span>
+              <span class="when">Feb 2023 &ndash; Jan 2024</span>
               <div class="what">
-                <strong>Product Designer &amp; Designer &mdash; Architectural Platform </strong>
-                <span class="company">Finch 3D Onboarding Redesign &middot; Remote</span>
+                <strong>UX Researcher &amp; Service Designer</strong>
+                <span class="company">GLOCAL Foundation of Canada &middot; Toronto, ON</span>
+                <p class="context">Non-profit civic engagement platforms for multilingual Canadians.</p>
                 <ul class="bullets">
-                  <li>
-                    Diagnosed why new users abandoned an onboarding step, using the product, competitor analysis of AEC
-software and my architecture background.
-                  </li>
+                  <li>Ran card sorting, surveys and usability tests with multilingual users.</li>
+                  <li>Redesigned the navigation from 14 items to 6 (57% fewer). My recommendations were adopted.</li>
                 </ul>
               </div>
             </div>
@@ -703,17 +699,46 @@ software and my architecture background.
             <div class="row">
               <span class="when">Feb 2019 &ndash; Dec 2022</span>
               <div class="what">
-                <strong>Lead Designer</strong>
+                <strong>Architectural &amp; Interior Designer</strong>
                 <span class="company">Archimama &middot; Milan, Italy</span>
+                <p class="context">Architecture and interior design studio. Lead designer on residential and commercial projects, from concept to detailed design.</p>
                 <ul class="bullets">
-                  <li>
-                    Directed cross-functional teams using human-centred discovery to balance competing stakeholder needs across 10+ delivered projects.
-                  </li>
-                  <li>
-                    Led mixed-methods research across 70+ residential units and presented findings and proposals to 75+ residents, building their feedback into final decisions.
-                  </li>
+                  <li>Designed homes and interiors, choosing layouts, materials and finishes with clients, and helped them picture the space before it was built.</li>
+                  <li>Researched residents&rsquo; needs across 70+ homes and presented to 75+ residents, bringing their feedback into design decisions.</li>
+                  <li>Managed a team of 3 junior designers and coordinated with engineers and contractors.</li>
                 </ul>
               </div>
+            </div>
+
+            <div class="row">
+              <span class="when">2013 &ndash; 2016</span>
+              <div class="what">
+                <strong>Project Coordinator</strong>
+                <span class="company">Alef (Architecture Firm)</span>
+                <ul class="bullets">
+                  <li>Coordinated architecture projects between clients, designers, engineers and contractors.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- How I design -->
+        <section class="block" aria-labelledby="how-h">
+          <span class="eyebrow">Approach</span>
+          <h2 id="how-h">How I Design</h2>
+          <div class="principles">
+            <div class="principle">
+              <strong>Reuse before reinvent.</strong>
+              <span>A strong design system makes us faster and keeps engineering happy.</span>
+            </div>
+            <div class="principle">
+              <strong>Let users and data decide.</strong>
+              <span>I test early and let what people actually do shape the design.</span>
+            </div>
+            <div class="principle">
+              <strong>Details all the way to launch.</strong>
+              <span>I review what&rsquo;s built against the design and give engineering clear, specific feedback.</span>
             </div>
           </div>
         </section>
@@ -723,39 +748,34 @@ software and my architecture background.
           <span class="eyebrow">Skillset</span>
           <h2 id="skill-h">What I Bring to the Table</h2>
           <p>
-            Research and service design are my core, backed by hands-on UI
-            design, accessibility expertise, and the front-end skills to build
-            and test my own prototypes.
+            Product design and research are my core, backed by design systems,
+            accessibility and enough code to build and test my own prototypes.
           </p>
 
           <div class="skill-grid">
             <div class="skill-group">
-              <h3>Service Design &amp; Research</h3>
-              <div class="skill-tags"><span>Field Research</span><span>User Interviews</span><span>Interview Synthesis</span><span>Usability Testing</span><span>Journey Mapping</span><span>Service Blueprinting</span><span>Co-design Workshops</span><span>Surveys</span><span>A/B Testing</span><span>Findings Reports</span></div>
+              <h3>Product &amp; UX</h3>
+              <div class="skill-tags"><span>User Flows</span><span>Information Architecture</span><span>Wireframes</span><span>High-fidelity UI</span><span>Prototyping</span><span>Micro-interactions</span><span>Responsive Web &amp; Mobile</span><span>AI Experience Design</span></div>
             </div>
             <div class="skill-group">
-              <h3>UX &amp; UI Design</h3>
-              <div class="skill-tags"><span>Mobile-first &amp; Responsive Design</span><span>Information Architecture</span><span>Wireframes</span><span>Prototypes</span><span>High-fidelity UI</span><span>Design Systems</span></div>
+              <h3>Research &amp; Data</h3>
+              <div class="skill-tags"><span>User Interviews</span><span>Usability Testing</span><span>Surveys</span><span>Card Sorting</span><span>Competitive Analysis</span><span>Synthesis</span><span>Journey Mapping</span><span>Service Blueprinting</span><span>Evidence-based Design Decisions</span></div>
             </div>
             <div class="skill-group">
-              <h3>Accessibility &amp; QA</h3>
-              <div class="skill-tags"><span>WCAG 2.1 AA</span><span>AODA</span><span>Plain Language</span><span>Inclusive Design</span><span>Structured QA Across User Roles</span></div>
+              <h3>Design Systems &amp; Accessibility</h3>
+              <div class="skill-tags"><span>Figma Components &amp; Libraries</span><span>Reusable UI Patterns</span><span>WCAG 2.1 AA</span><span>AODA</span><span>Pre-launch Design QA</span></div>
             </div>
             <div class="skill-group">
-              <h3>Business &amp; Stakeholders</h3>
-              <div class="skill-tags"><span>Research-to-Business Recommendations</span><span>Leading Meetings</span><span>Client &amp; Leadership Presentations</span><span>Agile (Scrum)</span><span>Workshop Facilitation</span></div>
+              <h3>Tools</h3>
+              <div class="skill-tags"><span>Figma</span><span>Figma Make</span><span>Maze</span><span>Dovetail</span><span>Miro</span><span>Photoshop</span><span>Illustrator</span><span>Adobe XD</span><span>Jira</span><span>Confluence</span></div>
             </div>
             <div class="skill-group">
-              <h3>Design Tools</h3>
-              <div class="skill-tags"><span>Figma</span><span>Miro</span><span>Axure</span><span>JustInMind</span><span>InVision</span><span>Sketch</span><span>Zeplin</span><span>Adobe XD</span><span>Photoshop</span><span>Illustrator</span></div>
+              <h3>Prototyping &amp; Code</h3>
+              <div class="skill-tags"><span>HTML</span><span>CSS / SASS</span><span>JavaScript</span><span>Claude Code</span><span>Lovable</span><span>Cursor</span><span>Coursework: React, Next.js, Python, PostgreSQL</span></div>
             </div>
             <div class="skill-group">
-              <h3>Front-end</h3>
-              <div class="skill-tags"><span>HTML5</span><span>CSS3 / SASS</span><span>JavaScript</span><span>React</span><span>Angular</span><span>NodeJS</span><span>WordPress</span></div>
-            </div>
-            <div class="skill-group">
-              <h3>Delivery</h3>
-              <div class="skill-tags"><span>Jira</span><span>Asana</span><span>Discovery-to-Live Phased Delivery</span></div>
+              <h3>Space &amp; 3D</h3>
+              <div class="skill-tags"><span>Interior Design</span><span>Materials &amp; Finishes</span><span>Autodesk Revit</span><span>BIM 360</span><span>Rhino</span></div>
             </div>
           </div>
         </section>
@@ -768,7 +788,7 @@ software and my architecture background.
           <div class="accolade">
             <strong>Master of Design</strong>
             <span class="sub">Politecnico di Milano &middot; Milan, Italy &middot; 2016&ndash;2019</span>
-            <span class="note">WES-evaluated credential</span>
+            <span class="note">104/110 (A+) &middot; WES-evaluated credential</span>
           </div>
           <div class="accolade">
             <strong>UX Design Certificate</strong>
